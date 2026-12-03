@@ -61,6 +61,7 @@ body {
 img {
     max-width: 100%;
     height: auto;
+    border-radius: 10px;
 }
 
 hr {
@@ -333,6 +334,10 @@ li {
     font-style: italic;
 }
 
+.toggle-btn:active {
+    color: black;
+}
+
 .toggle-btn img {
     width: 20px;
     height: auto;
@@ -377,6 +382,25 @@ td:nth-child(even) {
     vertical-align: middle;
     text-align: center;
     padding: var(--spacing);
+}
+
+.contact .titlecard {
+    text-align: left;
+}
+
+.contact .row>div:nth-of-type(2) {
+    width: 60%;
+    text-align: left;
+}
+
+.contact .row>div:nth-of-type(1) {
+    width: 40%;
+    height: 400px;
+    background-image: url(./assets/contact.png);
+    background-position: center;
+    background-size: cover;
+    margin-right: var(--spacing);
+    border-radius: 15px;
 }
 
 /* FOOTER -------------------------------------------------- */
